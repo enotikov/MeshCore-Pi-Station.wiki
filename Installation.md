@@ -11,11 +11,11 @@
 
 ## Установка пакета
 
-Скачайте актуальный `meshcore-pi-station_0.5.1_all.deb`, затем выполните:
+Скачайте актуальный `meshcore-pi-station_0.6.0_all.deb`, затем выполните:
 
 ```bash
 sudo apt update
-sudo apt install ./meshcore-pi-station_0.5.1_all.deb
+sudo apt install ./meshcore-pi-station_0.6.0_all.deb
 sudo systemctl status meshcore-pi-station
 ```
 
@@ -25,7 +25,7 @@ sudo systemctl status meshcore-pi-station
 hostname -I
 ```
 
-После установки приложение работает в режиме симулятора. Подключение реального радио и прошивка включаются отдельно.
+После установки приложение работает в режиме симулятора. При первом открытии мастер предложит выбрать USB/BLE, язык, пользователя, пароль и локальный HTTPS. Изменения подключения вступают в силу после перезапуска службы.
 
 ## Обновление
 
