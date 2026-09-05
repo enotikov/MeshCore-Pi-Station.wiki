@@ -9,6 +9,6 @@
 - [[Очередь сообщений|Message-Queue]]
 - [[Копии и восстановление|Backup-and-Recovery]]
 - [[Диагностика|Troubleshooting]]
-- [[Релиз 0.9.0|Release-0.9.0]]
+- [[Релиз 1.0.0|Release-1.0.0]]
 - [[English|English]]
 - [GitHub repository](https://github.com/enotikov/MeshCore-Pi-Station)
