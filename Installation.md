@@ -11,12 +11,12 @@
 
 ## Установка пакета
 
-Скачайте `.deb` и файл `.deb.sha256` со [страницы релиза 0.7.0](https://github.com/enotikov/MeshCore-Pi-Station/releases/tag/v0.7.0) в один каталог, затем выполните:
+Скачайте пакет и контрольную сумму из каталога [`dist` тега v0.9.0](https://github.com/enotikov/MeshCore-Pi-Station/tree/v0.9.0/dist) в один каталог, затем выполните:
 
 ```bash
-sha256sum -c meshcore-pi-station_0.7.0_all.deb.sha256
+sha256sum -c meshcore-pi-station_0.9.0_all.deb.sha256
 sudo apt update
-sudo apt install ./meshcore-pi-station_0.7.0_all.deb
+sudo apt install ./meshcore-pi-station_0.9.0_all.deb
 sudo systemctl status meshcore-pi-station
 ```
 
@@ -43,7 +43,7 @@ sudo systemctl restart meshcore-pi-station
 
 История и настройки сохраняются в `/var/lib/meshcore-pi-station`.
 
-Перед обновлением создайте [[резервную копию|Backup-and-Recovery]] и отдельно сохраните конфигурацию подключения и TLS. Если в прежней версии пароль был пуст, после обновления вход потребует код из `setup-token`. Уже заданный постоянный пароль сохраняется. Релиз проверен автоматическими тестами и с симулятором; испытания на физических Raspberry Pi и Heltec при подготовке 0.7.0 не проводились.
+Перед обновлением создайте [[резервную копию|Backup-and-Recovery]] и отдельно сохраните конфигурацию подключения, TLS и identity. Если в прежней версии пароль был пуст, после обновления вход потребует код из `setup-token`. Уже заданный постоянный пароль сохраняется. Релиз проверен 33 автоматическими тестами и с симулятором; испытания на физических Raspberry Pi и Heltec при подготовке 0.9.0 не проводились.
 
 ## Удаление
 

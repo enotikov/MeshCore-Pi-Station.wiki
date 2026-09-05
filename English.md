@@ -2,9 +2,9 @@
 
 MeshCore Pi Station is a self-hosted bilingual Raspberry Pi web companion for MeshCore radios connected over USB serial or Bluetooth Low Energy.
 
-Current version: **0.7.0** — [release and installation package](https://github.com/enotikov/MeshCore-Pi-Station/releases/tag/v0.7.0).
+Current version: **0.9.0** — [release notes](https://github.com/enotikov/MeshCore-Pi-Station/blob/v0.9.0/docs/releases/0.9.0.md) and [installation package](https://github.com/enotikov/MeshCore-Pi-Station/raw/v0.9.0/dist/meshcore-pi-station_0.9.0_all.deb).
 
-It provides messaging, contacts, channels, packet monitoring, telemetry, geographic maps, radio configuration, HTTPS authentication, encrypted backups and authenticated Heltec V4 firmware flashing over USB. Version 0.7.0 adds protected initial access, login throttling, queue cancellation and expiry, manual retry, explicit unconfirmed delivery and validated backup merging with pre-restore snapshots.
+It provides messaging, contacts, channels, packet monitoring, telemetry, geographic maps, radio configuration, HTTPS authentication, encrypted backups and authenticated Heltec V4 firmware flashing over USB. Version 0.9.0 adds per-node link analytics, a unified health dashboard, Raspberry Pi power and memory diagnostics, global message search, manual radio reconnect, encrypted scheduled backups and a privacy-filtered support report. Outbound messages are limited consistently to 133 characters in both the browser and API.
 
 ## Initial login and upgrade
 
@@ -34,7 +34,7 @@ To roll back, stop the service, preserve the current database and any WAL/SHM fi
 
 ## Verification
 
-27 automated tests and GitHub Actions passed. Browser checks used the simulator; physical Raspberry Pi installation and Heltec testing were not performed during release preparation. In-app self-updates, full system archives and user-session management are deferred.
+33 automated tests passed. Browser checks used the simulator; physical Raspberry Pi installation and Heltec testing were not performed during release preparation. In-app self-updates, full system archives and user-session management are deferred.
 
 Installing the Raspberry Pi package does not modify a connected board. Flashing is a separate, opt-in Settings operation. Regular application images are written at `0x10000`; `*merged.bin` images use a full erase and are written from `0x0`.
 
