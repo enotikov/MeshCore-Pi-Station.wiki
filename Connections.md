@@ -25,7 +25,7 @@ sudo systemctl restart meshcore-pi-station
 sudo journalctl -u meshcore-pi-station -f
 ```
 
-Служебный пользователь `meshcore` автоматически включается в группу `dialout`.
+Служебный пользователь `meshcore` автоматически включается в `dialout`, а также в `plugdev` для native USB ESP32-S3 и `video` для диагностики питания Raspberry Pi, если эти группы существуют.
 
 ## Bluetooth Low Energy
 

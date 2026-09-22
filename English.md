@@ -2,9 +2,9 @@
 
 MeshCore Pi Station is a self-hosted bilingual Raspberry Pi web companion for MeshCore radios connected over USB serial or Bluetooth Low Energy.
 
-Current version: **1.0.0** — [release notes](https://github.com/enotikov/MeshCore-Pi-Station/blob/v1.0.0/docs/releases/1.0.0.md) and [installation package](https://github.com/enotikov/MeshCore-Pi-Station/raw/v1.0.0/dist/meshcore-pi-station_1.0.0_all.deb).
+Current version: **1.0.1** — [release notes](https://github.com/enotikov/MeshCore-Pi-Station/releases/tag/v1.0.1) and [installation package](https://github.com/enotikov/MeshCore-Pi-Station/releases/download/v1.0.1/meshcore-pi-station_1.0.1_all.deb).
 
-It provides messaging, contacts, channels, packet monitoring, telemetry, geographic maps, radio configuration, HTTPS authentication, encrypted backups and authenticated Heltec V4 firmware flashing over USB. Version 1.0.0 adds an acknowledgeable warning center, per-node signal trends, route history and a read-only GitHub Release checker. Outbound messages are limited consistently to 133 characters in both the browser and API.
+It provides messaging, contacts, channels, packet monitoring, telemetry, geographic maps, radio configuration, HTTPS authentication, encrypted backups and authenticated Heltec V4 firmware flashing over USB. Version 1.0.1 improves backup responsiveness, CSV safety, map compatibility and rollback-safe installation. Outbound messages are limited consistently to 133 characters in both the browser and API.
 
 ## Initial login and upgrade
 
@@ -34,7 +34,7 @@ To roll back, stop the service, preserve the current database and any WAL/SHM fi
 
 ## Verification
 
-36 automated tests passed. At the project owner's direction, physical Raspberry Pi installation and Heltec testing were skipped during release preparation. Automatic package installation, full system archives and user-session management are deferred.
+Version 1.0.1 passed automated tests and was installed on a physical Raspberry Pi running Debian 13. A Heltec V4 was backed up, flashed with official USB Companion 1.17.1 and connected over USB serial. BLE, RF messaging and regional settings remain to be validated.
 
 Installing the Raspberry Pi package does not modify a connected board. Flashing is a separate, opt-in Settings operation. Regular application images are written at `0x10000`; `*merged.bin` images use a full erase and are written from `0x0`.
 

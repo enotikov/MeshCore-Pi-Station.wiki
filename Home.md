@@ -2,7 +2,7 @@
 
 MeshCore Pi Station превращает Raspberry Pi в автономную станцию управления MeshCore Companion Radio. Heltec V4 подключается по USB или Bluetooth Low Energy, а управление выполняется через русско- и англоязычный веб-интерфейс.
 
-Актуальная версия: **1.0.0** — [[описание релиза|Release-1.0.0]] и [установочный пакет](https://github.com/enotikov/MeshCore-Pi-Station/raw/v1.0.0/dist/meshcore-pi-station_1.0.0_all.deb).
+Актуальная версия: **1.0.1** — [[описание релиза|Release-1.0.1]] и [установочный пакет](https://github.com/enotikov/MeshCore-Pi-Station/releases/download/v1.0.1/meshcore-pi-station_1.0.1_all.deb).
 
 ## Основные возможности
 
@@ -41,6 +41,7 @@ MeshCore Pi Station превращает Raspberry Pi в автономную с
 - [[Очередь и статусы сообщений|Message-Queue]]
 - [[Резервные копии и восстановление|Backup-and-Recovery]]
 - [[Диагностика|Troubleshooting]]
+- [[Релиз 1.0.1|Release-1.0.1]]
 - [[Релиз 1.0.0|Release-1.0.0]]
 - [[English overview|English]]
 

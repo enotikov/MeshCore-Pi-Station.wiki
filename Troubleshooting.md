@@ -42,7 +42,7 @@ ls -l /dev/serial/by-id/ /dev/ttyACM* /dev/ttyUSB* 2>/dev/null
 groups meshcore
 ```
 
-Проверьте USB-кабель, питание и наличие группы `dialout` у пользователя `meshcore`.
+Проверьте USB-кабель, питание и наличие групп `dialout` и `plugdev` у пользователя `meshcore`.
 
 ## BLE не подключается
 

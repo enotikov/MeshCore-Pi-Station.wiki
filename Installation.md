@@ -11,12 +11,12 @@
 
 ## Установка пакета
 
-Скачайте пакет и контрольную сумму из каталога [`dist` тега v1.0.0](https://github.com/enotikov/MeshCore-Pi-Station/tree/v1.0.0/dist) в один каталог, затем выполните:
+Скачайте пакет и контрольную сумму из каталога [GitHub Release v1.0.1](https://github.com/enotikov/MeshCore-Pi-Station/releases/tag/v1.0.1) в один каталог, затем выполните:
 
 ```bash
-sha256sum -c meshcore-pi-station_1.0.0_all.deb.sha256
+sha256sum -c meshcore-pi-station_1.0.1_all.deb.sha256
 sudo apt update
-sudo apt install ./meshcore-pi-station_1.0.0_all.deb
+sudo apt install ./meshcore-pi-station_1.0.1_all.deb
 sudo systemctl status meshcore-pi-station
 ```
 
@@ -43,7 +43,7 @@ sudo systemctl restart meshcore-pi-station
 
 История и настройки сохраняются в `/var/lib/meshcore-pi-station`.
 
-Перед обновлением создайте [[резервную копию|Backup-and-Recovery]] и отдельно сохраните конфигурацию подключения, TLS и identity. Если в прежней версии пароль был пуст, после обновления вход потребует код из `setup-token`. Уже заданный постоянный пароль сохраняется. Релиз проверен 36 автоматическими тестами; по решению владельца физические испытания Raspberry Pi и Heltec при подготовке 1.0.0 пропущены.
+Перед обновлением создайте [[резервную копию|Backup-and-Recovery]] и отдельно сохраните конфигурацию подключения, TLS и identity. Если в прежней версии пароль был пуст, после обновления вход потребует код из `setup-token`. Уже заданный постоянный пароль сохраняется. Версия 1.0.1 проверена автоматическими тестами и установлена на физический Raspberry Pi с Debian 13. Heltec V4 прошита официальной USB Companion 1.17.1 и подключена по USB serial; BLE, радиообмен и региональные настройки требуют отдельной проверки.
 
 ## Удаление
 
